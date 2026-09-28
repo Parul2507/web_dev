@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav bar</title>
+</head>
+<style>
+    :root{
+        --color: rgb(245, 183, 245);
+        --colorsec: rgb(245, 245, 163);
+    }
+    *{
+        margin: 0;
+        padding: 5px;
+    }
+    body{
+        background-color: var(--colorsec);
+    }
+    .nav{
+        background-color: var(--color);
+        padding: 10px;
+        margin: 12px;
+    }
+    ul{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+    li{
+        list-style: none;
+        border: 2px var(--colorsec);
+        border-radius: 10px;
+    }
+    .box{
+        border: 2px black;
+        padding: 15px;
+        margin: 20px;
+        background-color: white;
+        border-radius: 8px;
+    }
+    .nav li:hover{
+        background-color: aquamarine;
+    }
+</style>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Projects</li>
+        </ul>
+    </div>
+    <div class="box">
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatem sequi obcaecati maxime explicabo accusantium, dolor deserunt, quasi aliquam quibusdam, voluptas maiores! Obcaecati eos unde illum aliquid quos dicta quis corporis sed fugit, molestias totam dolorem iusto quas nulla eveniet praesentium fugiat architecto hic! Reprehenderit, officiis. Sint, suscipit tenetur aliquam at aperiam incidunt, in assumenda unde laboriosam, dolore porro. Impedit, accusantium.
+        </p>
+    </div>
+</body>
+</html>

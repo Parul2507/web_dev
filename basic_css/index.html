@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* Element Selector */
+        /* div {
+            color: red;
+        } */
+
+        /* Class Selector */
+        .red {
+            color: purple;
+        }
+
+        /* ID Selector */
+        #green {
+            background-color: green;
+        }
+
+        /* Child Selector */
+        div > p {
+            background-color: rgb(249, 181, 98);
+        }
+
+        /* Descendant Selector  */
+        div p {
+            color: pink;
+            background-color: yellow;
+        }
+
+        /* Universal Selector  */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Psuedo Selector  */
+        a:visited {
+            color: red;
+        }
+        a:link {
+            color: blue;
+        }
+
+        a:hover {
+            color: rgb(244, 121, 141);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="red">Hey CSS</div>
+    <div id="green">Hey i am div 2</div>
+    <!-- <div>
+        <p>Hey i am a para</p>
+    </div> -->
+    <div>
+        <article>
+            <p>I am another para</p>
+        </article>
+    </div>
+    <a href="https://www.google.com">Go to google</a>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 100px;
+        }
+        ul li {
+            margin: 15px; 
+        }
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(185, 120, 246, 0.836);
+        }
+        .boxes {
+            border: 2px solid black;
+            margin: 10px;
+            height: 500px;
+            display: flex;
+            background-color: aquamarine;
+        }
+        .box1 {
+            border: 2px solid black;
+            margin: 30px;
+            background-color: red;
+            width: 500px;
+        }
+        .box2 {
+            background-color: pink;
+        }
+        .box3 {
+            border: 2px solid black;
+            background-color: brown;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            margin: 10px;
+        }
+        footer {
+            text-align: center;
+            background-color: rgb(243, 177, 54);
+            padding: 30px;
+        }
+        .logo {
+            margin: 10px;
+            display: flex;
+            justify-content: flex-end;
+            overflow: auto;
+        }
+        img {
+            position: fixed;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Project</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <div class="boxes">
+        <div class="box1"></div>
+        <div class="box1 box2"></div>
+    </div>
+    </main>
+    <div class="logo">
+        <img src="https://www.magnific.com/free-photos-vectors/beautiful-logo" height="50">
+    </div>
+    <div class="box3">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi esse voluptatum ex accusamus quam ipsam fuga, quod qui beatae nemo? Facere at deserunt dolores sint doloribus recusandae eius libero! Cum.Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi esse voluptatum ex accusamus quam ipsam fuga, quod qui beatae nemo? Facere at deserunt dolores sint doloribus recusandae eius libero! Cum.
+    </div>
+    <footer>
+        This is footer
+    </footer>
+</body>
+</html>

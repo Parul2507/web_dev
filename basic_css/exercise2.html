@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2</title>
+    <style>
+        div p:first-child{
+            background-color: yellow;
+            color: red;
+        }
+        div p:not(:first-child){
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non pulvinar diam.</p>
+        <p>Aenean vehicula egestas sem eget sollicitudin. Vestibulum ac pretium magna. Aliquam nec tellus mi.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, perspiciatis!</p>
+    </div>
+    <div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non pulvinar diam..</p>
+        <p>Aen Proin tristique tortor eget enim porttitor aliquam</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, perspiciatis!</p>
+    </div>
+</body>
+</html>
